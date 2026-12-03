@@ -1,10 +1,10 @@
 {
-  "snapshotAt": "2026-12-03T01:28:18-05:00",
+  "snapshotAt": "2026-12-03T01:33:34-05:00",
   "source": "Grok Bot usage report (shares of all Grok Bot usage; '<1%' stored as 0.5 with lt1:true)",
   "plan": "Premium",
   "weekly": {
-    "limitUsedPct": 63.2,
-    "grokBotUsedPct": 26,
+    "limitUsedPct": 64.1,
+    "grokBotUsedPct": 27.2,
     "sharedWithOtherApps": true,
     "resetsAt": "2026-12-03T13:58:00-05:00",
     "window": "Nov 26 - Dec 3 (UTC)",
@@ -13,10 +13,10 @@
         "day": "2026-12-03",
         "total": 100,
         "bots": {
-          "Data Engineer": 31,
-          "Designer": 28,
-          "App Builder": 26,
-          "Chief of Staff": 15
+          "Data Engineer": 30,
+          "Designer": 27,
+          "App Builder": 25,
+          "Chief of Staff": 18
         }
       }
     ]
@@ -34,17 +34,17 @@
       },
       {
         "bot": "Data Engineer",
-        "total": 33,
+        "total": 32,
         "activity": {
-          "Bot-to-bot": 29,
+          "Bot-to-bot": 28,
           "Chats with you": 4
         }
       },
       {
         "bot": "Chief of Staff",
-        "total": 22,
+        "total": 23,
         "activity": {
-          "Bot-to-bot": 12,
+          "Bot-to-bot": 13,
           "Chats with you": 10,
           "Routines": 0.5
         }
@@ -117,8 +117,8 @@
         "day": "2026-12-03",
         "total": 21,
         "activity": {
-          "Bot-to-bot": 17,
-          "Chats with you": 4
+          "Bot-to-bot": 18,
+          "Chats with you": 3
         }
       }
     ],
