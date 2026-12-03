@@ -1,98 +1,118 @@
 {
-  "snapshotAt": "2026-11-10T17:48:00-05:00",
+  "snapshotAt": "2026-12-03T00:11:31-05:00",
   "source": "Grok Bot usage report (shares of all Grok Bot usage; '<1%' stored as 0.5 with lt1:true)",
   "plan": "Premium",
   "weekly": {
-    "limitUsedPct": 79.3,
-    "grokBotUsedPct": 71.7,
+    "limitUsedPct": 36.9,
+    "grokBotUsedPct": 1,
     "sharedWithOtherApps": true,
-    "resetsAt": "2026-11-12T13:58:00-05:00",
-    "window": "Nov 5 - Nov 10 (UTC)",
+    "resetsAt": "2026-12-03T13:58:00-05:00",
+    "window": "Nov 26 - Dec 3 (UTC)",
     "byDayBot": [
       {
-        "day": "2026-11-06",
-        "total": 0.5,
-        "bots": {
-          "Chief of Staff": 0.5
-        }
-      },
-      {
-        "day": "2026-11-08",
-        "total": 0.5,
-        "bots": {
-          "Chief of Staff": 0.5
-        }
-      },
-      {
-        "day": "2026-11-10",
+        "day": "2026-12-03",
         "total": 100,
         "bots": {
-          "App Builder": 38,
-          "Data Engineer": 37,
-          "Chief of Staff": 19,
-          "Designer": 6,
-          "Fleet Architect": 0.5
+          "Chief of Staff": 62,
+          "Data Engineer": 38
         }
       }
     ]
   },
   "last30": {
-    "window": "Oct 11 - Nov 10 (UTC)",
+    "window": "Nov 3 - Dec 3 (UTC)",
     "byBotActivity": [
       {
-        "bot": "Retired bots & group chats",
-        "total": 34,
-        "activity": {
-          "Group chats": 30,
-          "Bot-to-bot": 4,
-          "Chats with you": 0.5
-        }
-      },
-      {
         "bot": "App Builder",
-        "total": 20,
+        "total": 35,
         "activity": {
-          "Bot-to-bot": 12,
-          "Group chats": 8,
-          "Chats with you": 0.5
-        }
-      },
-      {
-        "bot": "Chief of Staff",
-        "total": 17,
-        "activity": {
-          "Chats with you": 7,
-          "Bot-to-bot": 4,
-          "Group chats": 4,
-          "Routines": 2
+          "Bot-to-bot": 31,
+          "Chats with you": 4
         }
       },
       {
         "bot": "Data Engineer",
-        "total": 17,
+        "total": 33,
         "activity": {
-          "Bot-to-bot": 15,
-          "Group chats": 1,
-          "Chats with you": 1
+          "Bot-to-bot": 31,
+          "Chats with you": 2
         }
       },
       {
-        "bot": "Head of Engineering",
-        "total": 9,
+        "bot": "Chief of Staff",
+        "total": 24,
         "activity": {
-          "Group chats": 9
+          "Bot-to-bot": 12,
+          "Chats with you": 12,
+          "Routines": 0.5
         }
       },
       {
         "bot": "Designer",
-        "total": 2,
+        "total": 6,
         "activity": {
-          "Bot-to-bot": 2,
+          "Bot-to-bot": 6,
           "Chats with you": 0.5
         }
       },
       {
         "bot": "Fleet Architect",
+        "total": 2,
+        "activity": {
+          "Chats with you": 2,
+          "Bot-to-bot": 0.5
+        }
+      }
+    ],
+    "byDayActivity": [
+      {
+        "day": "2026-11-04",
+        "total": 13,
+        "activity": {
+          "Bot-to-bot": 7,
+          "Chats with you": 6
+        }
+      },
+      {
+        "day": "2026-11-05",
+        "total": 8,
+        "activity": {
+          "Bot-to-bot": 5,
+          "Chats with you": 3
+        }
+      },
+      {
+        "day": "2026-11-06",
+        "total": 0.5,
+        "activity": {
+          "Routines": 0.5
+        }
+      },
+      {
+        "day": "2026-11-08",
+        "total": 0.5,
+        "activity": {
+          "Routines": 0.5,
+          "Chats with you": 0.5
+        }
+      },
+      {
+        "day": "2026-11-10",
+        "total": 74,
+        "activity": {
+          "Bot-to-bot": 68,
+          "Chats with you": 6
+        }
+      },
+      {
+        "day": "2026-11-13",
+        "total": 4,
+        "activity": {
+          "Chats with you": 4
+        }
+      },
+      {
+        "day": "2026-12-03",
         "total": 1,
         "activity": {
           "Chats with you": 1,
@@ -100,137 +120,7 @@
         }
       }
     ],
-    "byDayActivity": [
-      {
-        "day": "2026-10-13",
-        "total": 0.5,
-        "activity": {
-          "Routines": 0.5
-        }
-      },
-      {
-        "day": "2026-10-15",
-        "total": 6,
-        "activity": {
-          "Bot-to-bot": 2,
-          "Chats with you": 2,
-          "Group chats": 1,
-          "Routines": 1
-        }
-      },
-      {
-        "day": "2026-10-16",
-        "total": 12,
-        "activity": {
-          "Group chats": 11,
-          "Bot-to-bot": 1,
-          "Routines": 0.5,
-          "Chats with you": 0.5
-        }
-      },
-      {
-        "day": "2026-10-17",
-        "total": 0.5,
-        "activity": {
-          "Routines": 0.5
-        }
-      },
-      {
-        "day": "2026-10-19",
-        "total": 6,
-        "activity": {
-          "Group chats": 6,
-          "Routines": 0.5
-        }
-      },
-      {
-        "day": "2026-10-23",
-        "total": 16,
-        "activity": {
-          "Group chats": 13,
-          "Bot-to-bot": 2,
-          "Chats with you": 1,
-          "Routines": 0.5
-        }
-      },
-      {
-        "day": "2026-10-24",
-        "total": 15,
-        "activity": {
-          "Group chats": 13,
-          "Bot-to-bot": 2,
-          "Chats with you": 0.5,
-          "Routines": 0.5
-        }
-      },
-      {
-        "day": "2026-10-29",
-        "total": 3,
-        "activity": {
-          "Group chats": 3,
-          "Routines": 0.5,
-          "Chats with you": 0.5
-        }
-      },
-      {
-        "day": "2026-10-30",
-        "total": 7,
-        "activity": {
-          "Group chats": 6,
-          "Bot-to-bot": 1,
-          "Chats with you": 0.5
-        }
-      },
-      {
-        "day": "2026-11-04",
-        "total": 5,
-        "activity": {
-          "Bot-to-bot": 3,
-          "Chats with you": 2
-        }
-      },
-      {
-        "day": "2026-11-05",
-        "total": 3,
-        "activity": {
-          "Bot-to-bot": 2,
-          "Chats with you": 1
-        }
-      },
-      {
-        "day": "2026-11-06",
-        "total": 0.5,
-        "activity": {
-          "Routines": 0.5
-        }
-      },
-      {
-        "day": "2026-11-08",
-        "total": 0.5,
-        "activity": {
-          "Routines": 0.5,
-          "Chats with you": 0.5
-        }
-      },
-      {
-        "day": "2026-11-10",
-        "total": 27,
-        "activity": {
-          "Bot-to-bot": 25,
-          "Chats with you": 2
-        }
-      }
-    ],
-    "byRoutine": [
-      {
-        "routine": "Deleted routines",
-        "share": 0.5
-      },
-      {
-        "routine": "Not from a routine",
-        "share": 100
-      }
-    ]
+    "byRoutine": []
   },
   "notAvailable": [
     "exact token counts",
