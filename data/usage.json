@@ -23,7 +23,49 @@
   },
   "last30": {
     "window": "Nov 3 - Dec 3 (UTC)",
-    "byBotActivity": [],
+    "byBotActivity": [
+      {
+        "bot": "Data Engineer",
+        "total": 33,
+        "activity": {
+          "Bot-to-bot": 29,
+          "Chats with you": 4
+        }
+      },
+      {
+        "bot": "App Builder",
+        "total": 31,
+        "activity": {
+          "Bot-to-bot": 28,
+          "Chats with you": 3
+        }
+      },
+      {
+        "bot": "Chief of Staff",
+        "total": 23,
+        "activity": {
+          "Bot-to-bot": 12,
+          "Chats with you": 11,
+          "Routines": 0.5
+        }
+      },
+      {
+        "bot": "Designer",
+        "total": 11,
+        "activity": {
+          "Bot-to-bot": 11,
+          "Chats with you": 0.5
+        }
+      },
+      {
+        "bot": "Fleet Architect",
+        "total": 2,
+        "activity": {
+          "Chats with you": 2,
+          "Bot-to-bot": 0.5
+        }
+      }
+    ],
     "byDayActivity": [
       {
         "day": "2026-11-04",
