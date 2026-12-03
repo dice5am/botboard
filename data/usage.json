@@ -1,10 +1,10 @@
 {
-  "snapshotAt": "2026-12-03T00:22:49-05:00",
+  "snapshotAt": "2026-12-03T00:42:37-05:00",
   "source": "Grok Bot usage report (shares of all Grok Bot usage; '<1%' stored as 0.5 with lt1:true)",
   "plan": "Premium",
   "weekly": {
-    "limitUsedPct": 39.3,
-    "grokBotUsedPct": 3.3,
+    "limitUsedPct": 45.8,
+    "grokBotUsedPct": 10.3,
     "sharedWithOtherApps": true,
     "resetsAt": "2026-12-03T13:58:00-05:00",
     "window": "Nov 26 - Dec 3 (UTC)",
@@ -13,8 +13,9 @@
         "day": "2026-12-03",
         "total": 100,
         "bots": {
-          "Data Engineer": 68,
-          "Chief of Staff": 32
+          "Data Engineer": 53,
+          "Designer": 32,
+          "Chief of Staff": 15
         }
       }
     ]
@@ -24,34 +25,34 @@
     "byBotActivity": [
       {
         "bot": "Data Engineer",
-        "total": 34,
+        "total": 35,
         "activity": {
-          "Bot-to-bot": 32,
-          "Chats with you": 2
+          "Bot-to-bot": 30,
+          "Chats with you": 5
         }
       },
       {
         "bot": "App Builder",
-        "total": 34,
+        "total": 32,
         "activity": {
-          "Bot-to-bot": 31,
+          "Bot-to-bot": 29,
           "Chats with you": 3
         }
       },
       {
         "bot": "Chief of Staff",
-        "total": 24,
+        "total": 23,
         "activity": {
           "Bot-to-bot": 12,
-          "Chats with you": 12,
+          "Chats with you": 11,
           "Routines": 0.5
         }
       },
       {
         "bot": "Designer",
-        "total": 6,
+        "total": 8,
         "activity": {
-          "Bot-to-bot": 6,
+          "Bot-to-bot": 8,
           "Chats with you": 0.5
         }
       },
@@ -67,10 +68,10 @@
     "byDayActivity": [
       {
         "day": "2026-11-04",
-        "total": 13,
+        "total": 12,
         "activity": {
           "Bot-to-bot": 7,
-          "Chats with you": 6
+          "Chats with you": 5
         }
       },
       {
@@ -98,25 +99,25 @@
       },
       {
         "day": "2026-11-10",
-        "total": 72,
+        "total": 68,
         "activity": {
-          "Bot-to-bot": 66,
+          "Bot-to-bot": 62,
           "Chats with you": 6
         }
       },
       {
         "day": "2026-11-13",
-        "total": 4,
+        "total": 3,
         "activity": {
-          "Chats with you": 4
+          "Chats with you": 3
         }
       },
       {
         "day": "2026-12-03",
-        "total": 3,
+        "total": 9,
         "activity": {
-          "Bot-to-bot": 2,
-          "Chats with you": 1
+          "Bot-to-bot": 5,
+          "Chats with you": 4
         }
       }
     ],
